@@ -10,7 +10,8 @@
 - **Issues & triage**: tracked in GitHub Issues for `liumingjian/ftp-master` via `gh` (`docs/agents/issue-tracker.md`, `docs/agents/triage-labels.md`).
 - **HTTP & SQL contracts**: edit `api/openapi.yaml` or `backend/internal/db/queries/*.sql`, then run `make generate`; verify with `make check-generated` (never hand-edit `*.gen.go`, `sqlcdb/`, or `schema.gen.ts`).
 - **Shared Tree, transfers & quotas**: see `docs/shared-tree.md` and `docs/adr/0008-proxy-transfers-for-throughput-audit.md` / `docs/adr/0010-hierarchical-storage-quotas.md`.
-- **Office Plugin**: server contract is `docs/office-integration.md` (ADR 0005); browser extension code lives in sibling repo `~/repos/wps-plugin` on branch `ftp-master`.
+- **Office Plugin**: server contract is `docs/office-integration.md` (ADR 0005); browser extension code lives in sibling repo `~/repos/apps/wps-plugin` on branch `ftp-master`.
+- **Code review**: read [CODING_STANDARDS.md](CODING_STANDARDS.md) in full during review (mechanical checks run in CI and are listed below).
 - **Local stack, routes, DB & Playwright QA**: see `docs/agents/local-env.md` (and `Makefile` for build/test targets).
 
 ## Invariants enforced by checks
