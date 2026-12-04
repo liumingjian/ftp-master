@@ -47,5 +47,5 @@ Design tokens live in `web/src/tokens.css` (imported first in `web/src/main.tsx`
 - **Ad-hoc Playwright scripts** (outside `web/`): resolve from `web/node_modules`:
   ```js
   import { createRequire } from 'node:module'
-  const { chromium } = createRequire(import.meta.url)('/Users/lmj/repos/ftp-master/web/node_modules/@playwright/test')
+  const { chromium } = createRequire(import.meta.url)('/Users/lmj/repos/apps/ftp-master/web/node_modules/@playwright/test')
   ```
